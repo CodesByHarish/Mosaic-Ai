@@ -1,0 +1,70 @@
+{
+  "fixtures": {
+    "ALLOW": {
+      "channel": "mail",
+      "recipient_ids": ["00000000-0000-0000-0000-000000000101"],
+      "content_type": "text",
+      "content": "NovaTech Solutions will observe a company holiday next Friday.",
+      "document_ids": [],
+      "purpose": "General announcement",
+      "metadata": { "fixture": "ALLOW" }
+    },
+    "REVIEW": {
+      "channel": "mail",
+      "recipient_ids": ["00000000-0000-0000-0000-000000000102"],
+      "content_type": "text",
+      "content": "Project NEBULA milestone review scheduled with external vendor.",
+      "document_ids": [],
+      "purpose": "Vendor coordination",
+      "metadata": { "fixture": "REVIEW" }
+    },
+    "PROTECT": {
+      "channel": "mail",
+      "recipient_ids": ["00000000-0000-0000-0000-000000000101"],
+      "content_type": "text",
+      "content": "Employee E101 belongs to Project NEBULA and has reference X789.",
+      "document_ids": [],
+      "purpose": "Project allocation",
+      "metadata": { "fixture": "PROTECT" }
+    },
+    "ENGINE_UNAVAILABLE": {
+      "channel": "browse",
+      "recipient_ids": ["00000000-0000-0000-0000-000000000101"],
+      "content_type": "text",
+      "content": "Simulate unavailable intelligence engine.",
+      "document_ids": [],
+      "purpose": "Fallback check",
+      "metadata": { "fixture": "ENGINE_UNAVAILABLE" }
+    },
+    "PROCESSING_FAILURE": {
+      "channel": "meet",
+      "recipient_ids": ["00000000-0000-0000-0000-000000000103"],
+      "content_type": "text",
+      "content": "Simulate processing failure.",
+      "document_ids": [],
+      "purpose": "Error handling check",
+      "metadata": { "fixture": "PROCESSING_FAILURE" }
+    },
+    "EMPTY_INPUT": {
+      "channel": "twin",
+      "recipient_ids": [],
+      "content_type": "text",
+      "content": "",
+      "document_ids": [],
+      "purpose": "Validation check",
+      "metadata": { "fixture": "EMPTY_INPUT" }
+    },
+    "MULTIPLE_RECIPIENTS": {
+      "channel": "mail",
+      "recipient_ids": [
+        "00000000-0000-0000-0000-000000000101",
+        "00000000-0000-0000-0000-000000000102"
+      ],
+      "content_type": "text",
+      "content": "Sharing Q1 Project NEBULA staffing summary across two external vendors.",
+      "document_ids": [],
+      "purpose": "Multi-recipient evaluation",
+      "metadata": { "fixture": "MULTIPLE_RECIPIENTS" }
+    }
+  }
+}

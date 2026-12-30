@@ -1,0 +1,38 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background-color: #090d12;
+  color: #f8fafc;
+}
+
+.mosaic-card {
+  background-color: #111820;
+  border: 1px solid #232d39;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.mosaic-btn {
+  background-color: #10b981;
+  color: #052e1f;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mosaic-btn-secondary {
+  background-color: #0d1219;
+  color: #f8fafc;
+  border: 1px solid #232d39;
+  border-radius: 6px;
+  padding: 7px 12px;
+  font-size: 12px;
+  cursor: pointer;
+}

@@ -1,0 +1,95 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+frontend/node_modules/
+extension/node_modules/
+
+# Next.js & Frontend builds
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+frontend/coverage/
+frontend/.tsbuildinfo
+next-env.d.ts
+
+# Chrome Extension builds
+extension/dist/
+extension/build/
+extension/*.zip
+extension/*.crx
+
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Environment & Secrets (Keep .env.example files tracked!)
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/.env.local
+extension/.env
+extension/.env.local
+*.pem
+*.key
+
+# Local databases & storage
+*.db
+*.sqlite
+*.sqlite3
+backend/tmp/
+backend/uploads/
+backend/logs/
+logs/
+*.log
+
+# AI / OCR model caches
+.cache/
+models_cache/
+huggingface/
+.paddleocr/
+torch_cache/
+
+# Playwright & test artifacts
+test-results/
+playwright-report/
+playwright/.cache/
+
+# IDE & OS files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

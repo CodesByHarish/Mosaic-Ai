@@ -1,0 +1,12 @@
+# Optional future AI, Document Processing, and OCR dependencies.
+# Do NOT install during foundation setup unless actively developing AI/OCR modules.
+# Install selectively per module when ready:
+#   groq>=0.13.0
+#   presidio-analyzer>=2.2.0
+#   sentence-transformers>=3.3.0
+#   pandas>=2.2.0
+#   PyMuPDF>=1.25.0
+#   openpyxl>=3.1.5
+#   python-docx>=1.1.2
+#   paddleocr>=2.9.0
+#   opencv-python>=4.10.0

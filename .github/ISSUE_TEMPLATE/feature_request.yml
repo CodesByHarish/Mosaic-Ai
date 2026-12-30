@@ -1,0 +1,9 @@
+name: Feature Request
+description: Propose a new capability or module enhancement
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature summary
+    validations:
+      required: true

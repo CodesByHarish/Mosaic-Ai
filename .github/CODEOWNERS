@@ -1,0 +1,29 @@
+# Mosaic AI — CODEOWNERS (Replace placeholder usernames with your GitHub handles)
+
+# Member 1: Mosaic Twin & Intelligence Engine
+/frontend/src/modules/twin/       @member1-handle
+/backend/app/modules/twin/        @member1-handle
+/backend/app/intelligence/        @member1-handle
+
+# Member 2: Mosaic Mail, Auth & Database
+/frontend/src/modules/mail/       @member2-handle
+/backend/app/modules/mail/        @member2-handle
+/backend/app/integrations/gmail/  @member2-handle
+/backend/app/models/              @member2-handle
+/backend/migrations/              @member2-handle
+
+# Member 3: Mosaic Browse, Chrome Extension & Design System
+/frontend/src/modules/browse/     @member3-handle
+/backend/app/modules/browse/      @member3-handle
+/extension/                       @member3-handle
+/frontend/src/components/         @member3-handle
+
+# Member 4: Mosaic Meet & OCR
+/frontend/src/modules/meet/       @member4-handle
+/backend/app/modules/meet/        @member4-handle
+/backend/app/integrations/ocr/    @member4-handle
+
+# Shared Contracts & Core (Require team review)
+/shared/contracts/                @member1-handle @member2-handle @member3-handle @member4-handle
+/backend/app/core/                @member1-handle @member2-handle @member3-handle @member4-handle
+/backend/app/api/v1/              @member1-handle @member2-handle @member3-handle @member4-handle
